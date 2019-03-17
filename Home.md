@@ -55,7 +55,7 @@ Struct MusicalComposition* cur1*cur2, далее начинается первы
 сумме. По две связи у элементов, которые должны поменяться местами и по
 одной связи у элементов, которые до cur1 и после cur2. В cur1-prev надо
 поменять указатель next с cur1 на сur2. В cur2-next надо поменять указатель
-prev с cur2 на cur1. В сur1 надо поменять prev с cur1->prev на cur2, next
+prev с cur2 на cur1. В сur1 надо поменять prev с cur1-prev на cur2, next
 поменять с cur2 на cur2-next(аналогично cur1-next-next). В cur2 надо
 поменять prev с cur1 на cur1-prev и next поменять с cur2-next на cur1. Cледует
 отметить, что менять адреса самих указателей не рекомендуется, потому что
