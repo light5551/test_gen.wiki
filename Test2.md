@@ -26,17 +26,12 @@ You can also add a list of elements:
 * which
 * are
 * going
-    * one
-    * two
 * to 
 * be 
 * displayed
 * as 
 * this !
 
-1. hey
-2. hoo
-  2. 1 
 
 
 
@@ -60,5 +55,7 @@ def double(L):
 ```
 
 An image can have a legend (and is set to 15 cm width by default)
+
+![](https://stepik.org/media/cache/images/courses/431/cover/20dcd1eb7a2c3be5736b9411dc1dbec5.png)
 
 
