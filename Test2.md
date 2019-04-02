@@ -2,7 +2,7 @@
 
 You can add a paragraph of one line or multiples lines.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam finibus nisl non leo rhoncus, quis porta nisi egestas. Ut et ex urna. Maecenas arcu ante, congue at commodo et, iaculis in nisi. Aenean vehicula blandit risus, vel pulvinar tellus luctus eget. Quisque nec ullamcorper arcu, et vestibulum nulla. Duis in auctor orci. Aliquam semper erat ac eros porttitor, non tincidunt mauris suscipit. Aenean sit amet sapien quis eros bibendum condimentum non vel lectus. Etiam ac dapibus ex. Nullam volutpat consequat gravida. Vestibulum vel sagittis dui. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Sed vel urna vel urna feugiat volutpat non et sem. Cras maximus dictum metus id posuere. Curabitur convallis maximus magna, id faucibus nibh egestas at. Mauris vitae efficitur libero.
+Бла бла
 
 You can add **bold text** or *italic text* or **bold and italic**.
 
@@ -53,9 +53,3 @@ def double(L):
     for x in L:
         yield x*2
 ```
-
-An image can have a legend (and is set to 15 cm width by default)
-
-![](https://stepik.org/media/cache/images/courses/431/cover/20dcd1eb7a2c3be5736b9411dc1dbec5.png)
-
-
