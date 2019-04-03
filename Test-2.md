@@ -3,6 +3,7 @@
 You can add a paragraph of one line or multiples lines.
 
 1  try
+
 2       <Инструкция>
 3  except <Тип_Исключения>:
 4      <Обработка_Исключения>
