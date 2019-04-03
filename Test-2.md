@@ -2,19 +2,6 @@
 
 You can add a paragraph of one line or multiples lines.
 
-1  try
-
-2       <Инструкция>
-3  except <Тип_Исключения>:
-4      <Обработка_Исключения>
-5  else
-6      # код для обработки случая, 
-7      # когда в try-блоке не было поймано исключение <Тип_Исключения>
-8  finally
-9     # код, который нужно выполнить при любом исходе
-
-1 > gdfg
-
 Бла бла
 
 You can add **bold text** or *italic text* or **bold and italic**.
