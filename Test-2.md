@@ -2,7 +2,7 @@
 
 You can add a paragraph of one line or multiples lines.
 
-1 gdfg
+1 > gdfg
 
 Бла бла
 
