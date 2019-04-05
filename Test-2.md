@@ -1,6 +1,6 @@
 ## Introduction
 
-You can add a paragraph of one line or multiples lines.
+You can add a paragraph of one line or multiples lines or `code`.
 
 Бла бла
 
