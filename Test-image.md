@@ -1,1 +1,1 @@
-![](https://avatars.mds.yandex.net/get-adv/60663/2a0000015dbbeb92d047b752eed0ada6b2d3/orig)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Python.svg/1200px-Python.svg.png)
