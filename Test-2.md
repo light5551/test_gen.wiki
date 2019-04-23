@@ -4,7 +4,7 @@ You can add a paragraph of one line or multiples lines.
 
 Бла бла
 
-You can add **bold text** or *italic text* or **bold and italic**.
+You can add **bold text** or *italic text* or.
 
 You can define headers:
 
