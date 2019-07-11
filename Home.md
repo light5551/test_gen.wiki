@@ -18,14 +18,14 @@ for (int j=0; j<len-1; j++)
 
 Переменная j<len-1 , потому что указатель cur2 из пункта указывает наследующий элемент первого. Когда бы наступила последняя итерация цикла то cur2 указывал уже на несуществующий элемент списка, что могло бы повлечь за собой ошибку сегментации. Дальше во внутри 1-ого цикла есть еще и второй цикл, который при каждой итерации первого цикла проходит по len-1-j элементов списка. Уже во 2-ом цикле происходит сравнение поля year двух элементов списка. Если cur1-year меньше cur2-year , то вызывается функция swap, которая меняет элементы местами (См. Рис. 1).
 
-![](https://github.com/light5551/test_gen/blob/test_branch/report_images/1.png?raw=true)
+![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi17OHs263jAhXCwosKHZkgByAQjRx6BAgBEAU&url=http%3A%2F%2Fprikol.bigmir.net%2Fview%2F315193&psig=AOvVaw2107pdBLtezAwrC-dI-zEw&ust=1562963754514149)
 
    Теперь рассмотрим функцию swap. В функции swap надо рассмотреть 3 случая:
 * Меняется “head” со следующим элементом;
 * Меняется два элемента списка, ни один из которых не является головой или хвостом списка;
 * Меняется хвост и предыдущий элемент. Для каждого случая нужен свой блок кода, состоящий из двух условий, поэтому в каждом блоке есть команда return – это сделано для того, чтобы Функция не проверяла лишние условия, когда заведомо следующие условия ложны (См. Рис. 2).
 
-![](https://github.com/light5551/test_gen/blob/test_branch/report_images/2.png?raw=true)
+![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi17OHs263jAhXCwosKHZkgByAQjRx6BAgBEAU&url=http%3A%2F%2Fprikol.bigmir.net%2Fview%2F315193&psig=AOvVaw2107pdBLtezAwrC-dI-zEw&ust=1562963754514149)
 
 **Принцип работы функции swap:**
 
@@ -35,17 +35,17 @@ for (int j=0; j<len-1; j++)
 
 Вся программа состоит из нескольких файлов. Один файл-main. c, который и содержит код для выполнения основной задачи. Главные функции этого файла уже были описаны ранее в 4 лабораторной и в пункте 1 В файле “course. sh” содержится скрипт на языке bash. Благодаря этому скрипту можно передать основной программе (main. c) любой файл, который содержит текст и лежит в одной директории. Также в этом файле реализована утилита beep(См. Рис. 3). Она нужна для того, чтобы компьютер подал звуковой сигнал, когда программа завершится. Это сделано для удобства программиста, так как если список будет состоять из тысячи и больше элементов, то сортировка может занять некоторое время.
 
-![](https://github.com/light5551/test_gen/blob/test_branch/report_images/3.png?raw=true)
+![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi17OHs263jAhXCwosKHZkgByAQjRx6BAgBEAU&url=http%3A%2F%2Fprikol.bigmir.net%2Fview%2F315193&psig=AOvVaw2107pdBLtezAwrC-dI-zEw&ust=1562963754514149)
 
 **Демонстрация работы программы.**
 
 Для того, чтобы показать работу функции llist_bubble_sort () используем код функции main из лабораторной работы No4 и исходные данные из нее же. Внутри функции main() происходит считывание значений и создание списка, состоящего из структур MusicalComposition, которые содержат:  название группы, альбома, год выхода альбома и указатели на предыдущий и следующий элементы списка. Сначала проверяется возможен ли push в списке и подсчет элементов(См. Рис. 4).
 
-![](https://github.com/light5551/test_gen/blob/test_branch/report_images/4.png?raw=true)
+![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi17OHs263jAhXCwosKHZkgByAQjRx6BAgBEAU&url=http%3A%2F%2Fprikol.bigmir.net%2Fview%2F315193&psig=AOvVaw2107pdBLtezAwrC-dI-zEw&ust=1562963754514149)
 
 Дальше идет сортировка списка функцией llist_bubble_sort () и после удаления одного элемента(См. Рис. 5).
 
-![](https://github.com/light5551/test_gen/blob/test_branch/report_images/5.png?raw=true)
+![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi17OHs263jAhXCwosKHZkgByAQjRx6BAgBEAU&url=http%3A%2F%2Fprikol.bigmir.net%2Fview%2F315193&psig=AOvVaw2107pdBLtezAwrC-dI-zEw&ust=1562963754514149)
 
 **Заключение.**
 
