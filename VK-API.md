@@ -13,13 +13,13 @@ VkApi.updateCurrentUser(<user_id>); //static method
 ```java
 int id = VkApi.getCurrentUser().id;//аналогично и с другими полями VKUser
 ```
-## Когда на вход подается _url_ вместо _id_
+## Когда на вход подается url вместо id
 Так как весь функционал написан для id, поэтому придется высчитать id по url главной страницы человека!
 ```java
 VkApi vk = new VkApi();
 int id = vk.getIdByUrl("https://vk.com/consolewritesj");
 ```
-## Что если не хочется каждый раз создавать экземпляр _VkApi_
+## Что если не хочется каждый раз создавать экземпляр VkApi
 Возможное решение:
 ```java
 Class SomeClass
