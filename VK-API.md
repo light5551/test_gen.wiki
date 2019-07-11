@@ -40,7 +40,7 @@ var friendsAnnaSergey = vk.getCommonFriends(VkAPI.getCurrentUser().userId, 14184
 ## Получение списка друзей
 ```java
 private static final String[] requestArgs = {\"photo_50\", \"education\"};
-private static final String orderFriends = "name";
+private static final String orderFriends = \"name\";
 ...
 ArrayList<VKUser> list = vk.getFriends(VkAPI.getCurrentUser().userId, orderFriends, requestArgs);   
 ```
