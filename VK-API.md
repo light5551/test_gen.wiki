@@ -17,7 +17,7 @@ int id = VkApi.getCurrentUser().id;//аналогично и с другими �
 Так как весь функционал написан для id, поэтому придется высчитать id по url главной страницы человека!
 ```java
 VkApi vk = new VkApi();
-int id = vk.getIdByUrl("https://vk.com/consolewritesj");
+int id = vk.getIdByUrl(**SOME URL**);
 ```
 ## Что если не хочется каждый раз создавать экземпляр VkApi
 Возможное решение:
@@ -39,7 +39,7 @@ var friendsAnnaSergey = vk.getCommonFriends(VkAPI.getCurrentUser().userId, 14184
 ```
 ## Получение списка друзей
 ```java
-private static final String[] requestArgs = {"photo_50", "education"};
+private static final String[] requestArgs = {\"photo_50\", \"education\"};
 private static final String orderFriends = "name";
 ...
 ArrayList<VKUser> list = vk.getFriends(VkAPI.getCurrentUser().userId, orderFriends, requestArgs);   
