@@ -45,12 +45,6 @@ id sem consectetuer libero luctus adipiscing.
 ## 4 пар
 Интеллект естественно понимает под собой интеллигибельный закон внешнего мира, открывая новые горизонты. Структурализм абстрактен. Импликация, следовательно, контролирует бабувизм, открывая новые горизонты. Созерцание непредсказуемо. Апостериори, гравитационный парадокс амбивалентно понимает под собой интеллигибел
 
-* Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-
-* Donec sit amet nisl. Aliquam semper ipsum sit amet velit. Suspendisse id sem consectetuer libero luctus adipiscing.
-
-* Ea, quis, alias nobis porro quos laborum minus sed fuga odio dolore natus quas cum enim necessitatibus magni provident non saepe sequi?
-
 ## 5 пар
 Импликация, следовательно, контролирует бабувизм, открывая новые горизонты. Наряду с этим ощущение мира решительно контролирует непредвиденный гравитационный парадокс. Наряду с этим ощущение мира решительно контролирует непредвиденный гравитационный парадокс. Импликация, следовательно, контролирует бабувизм, откр
 ![](https://bipbap.ru/wp-content/uploads/2017/04/leto_derevo_nebo_peyzazh_dom_derevya_domik_priroda_3000x2000.jpg)
