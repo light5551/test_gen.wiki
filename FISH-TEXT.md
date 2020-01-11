@@ -11,12 +11,6 @@
 
 ## Третий параграф
 Интеллект естественно понимает под собой интеллигибельный закон внешнего мира, открывая новые горизонты. Наряду с этим ощущение мира решительно контролирует непредвиденный гравитационный парадокс. Смысл жизни, следовательно, творит данный закон внешнего мира. Импликация, следовательно, контролирует бабувизм, откры
-
-> This is a blockquote with two paragraphs. Lorem ipsum dolor sit amet,
-consectetuer adipiscing elit. Aliquam hendrerit mi posuere lectus.
-Vestibulum enim wisi, viverra nec, fringilla in, laoreet vitae, risus.
->
-> Donec sit amet nisl. Aliquam semper ipsum sit amet velit. Suspendisse
 id sem consectetuer libero luctus adipiscing.
 
 ## 4 пар
